@@ -46,62 +46,62 @@
 /* DARK is primary + default */
 :root {
   color-scheme: dark;
-  --background: #070b12;
-  --foreground: #e8eef5;
-  --card: #0f151f;
-  --card-foreground: #e8eef5;
-  --popover: #0f151f;
-  --popover-foreground: #e8eef5;
-  --primary: #22d3ee;
-  --primary-foreground: #04080e;
-  --secondary: #151c28;
-  --secondary-foreground: #e8eef5;
-  --muted: #151c28;
-  --muted-foreground: #8b97a8;
-  --accent: #2dd4bf;
-  --accent-foreground: #04080e;
-  --destructive: #f87171;
-  --border: #1f2937;
-  --input: #1f2937;
-  --ring: #22d3ee;
+  --background: #0a0a0b;
+  --foreground: #f0ede8;
+  --card: #141416;
+  --card-foreground: #f0ede8;
+  --popover: #141416;
+  --popover-foreground: #f0ede8;
+  --primary: #f5a623;
+  --primary-foreground: #0a0a0b;
+  --secondary: #1a1a1d;
+  --secondary-foreground: #f0ede8;
+  --muted: #1a1a1d;
+  --muted-foreground: #9b9892;
+  --accent: #2d6a4f;
+  --accent-foreground: #f0ede8;
+  --destructive: #ef4444;
+  --border: #2a2a2d;
+  --input: #2a2a2d;
+  --ring: #f5a623;
 
-  --amber: #22d3ee;
-  --amber-soft: rgba(34, 211, 238, 0.12);
-  --forest: #2dd4bf;
-  --status: #34d399;
-  --surface: #0f151f;
-  --hairline: #1f2937;
+  --amber: #f5a623;
+  --amber-soft: rgba(245, 166, 35, 0.12);
+  --forest: #2d6a4f;
+  --status: #00e676;
+  --surface: #141416;
+  --hairline: #2a2a2d;
 
   --radius: 0.625rem;
 }
 
 .light {
   color-scheme: light;
-  --background: #f6f8fb;
-  --foreground: #0b1220;
+  --background: #fafaf8;
+  --foreground: #1a1a1a;
   --card: #ffffff;
-  --card-foreground: #0b1220;
+  --card-foreground: #1a1a1a;
   --popover: #ffffff;
-  --popover-foreground: #0b1220;
-  --primary: #0e7490;
+  --popover-foreground: #1a1a1a;
+  --primary: #b87410;
   --primary-foreground: #ffffff;
-  --secondary: #eaf0f5;
-  --secondary-foreground: #0b1220;
-  --muted: #eaf0f5;
-  --muted-foreground: #56657a;
-  --accent: #0f766e;
+  --secondary: #f0eee9;
+  --secondary-foreground: #1a1a1a;
+  --muted: #f0eee9;
+  --muted-foreground: #6b685f;
+  --accent: #2d6a4f;
   --accent-foreground: #ffffff;
   --destructive: #dc2626;
-  --border: #d8e0ea;
-  --input: #d8e0ea;
-  --ring: #0e7490;
+  --border: #e2dfd8;
+  --input: #e2dfd8;
+  --ring: #b87410;
 
-  --amber: #0e7490;
-  --amber-soft: rgba(14, 116, 144, 0.1);
-  --forest: #0f766e;
+  --amber: #b87410;
+  --amber-soft: rgba(184, 116, 16, 0.1);
+  --forest: #2d6a4f;
   --status: #0a9d54;
   --surface: #ffffff;
-  --hairline: #d8e0ea;
+  --hairline: #e2dfd8;
 }
 
 @layer base {
@@ -119,7 +119,7 @@
   }
   ::selection {
     background: var(--amber);
-    color: #04080e;
+    color: #0a0a0b;
   }
 }
 

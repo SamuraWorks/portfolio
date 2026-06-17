@@ -72,7 +72,7 @@ export const STORY_TITLE = "From Ganya Village to Building Tech for Africa"
 export const STORY_PARAGRAPHS = [
   "My name is Samuel Samura — an Electrical and Electronics Engineering student, technology enthusiast, and innovation-driven problem solver from Sierra Leone.",
   "I was born in Ganya Village, Falaba District, Northern Sierra Leone, and raised in Kabala, Koinadugu District. Growing up in communities where access to technology and modern infrastructure was limited, I developed a deep curiosity about how things work and how innovation can solve real-world problems.",
-  "My educational journey began at Nazareth House Apostolate Primary School in Kabala, where I built a strong foundation in learning and discipline. I later attended Kabala Secondary School before proceeding to Kabala Christian Secondary School in 2017 to pursue my secondary education in the science stream. During these years, my fascination with mathematics, physics, electricity, and technology grew — inspiring my ambition to become an engineer.",
+  "My educational journey began at Nazareth House Apostolate Primary School in Kabala, where I built a strong foundation in learning and discipline. I later attended J.S. Kabala Secondary School before proceeding to Kabala Christian Secondary School in 2017 to pursue my secondary education in the science stream. During these years, my fascination with mathematics, physics, electricity, and technology grew — inspiring my ambition to become an engineer.",
   "Today, I am a fourth-year Electrical and Electronics Engineering student at Fourah Bay College, University of Sierra Leone, specializing in Computer and Communication Engineering. My studies have expanded my interests into software engineering, artificial intelligence, embedded systems, communication technologies, renewable energy, and innovation-driven development.",
   "What started as curiosity across two Northern Sierra Leone communities — Ganya Village in Falaba District and Kabala in Koinadugu District — has grown into a mission to use technology, engineering, and innovation to create practical solutions that improve lives across Sierra Leone and Africa.",
 ]
@@ -84,7 +84,7 @@ export const TIMELINE_STOPS: TimelineStop[] = [
   { title: "Born in Ganya Village, Falaba District", detail: "Northern Sierra Leone" },
   { title: "Raised in Kabala, Koinadugu District" },
   { title: "Nazareth House Apostolate Primary School", detail: "Kabala" },
-  { title: "Kabala Secondary School" },
+  { title: "J.S. Kabala Secondary School" },
   { title: "Kabala Christian Secondary School", detail: "Science Stream, 2017" },
   {
     title: "Fourah Bay College, University of Sierra Leone",
@@ -120,8 +120,7 @@ export const PROJECTS: Project[] = [
   {
     name: "GreenShift Climate Innovation",
     role: "Co-Founder & Project Lead",
-    supportedBy: "Sierra Electric Technologies",
-    logo: "/greenshift-logo.png",
+    supportedBy: "Sierra Electric Technologies · Freetown City Council",
     description:
       "A climate innovation initiative empowering young people to build solutions in renewable energy, e-waste management, environmental sustainability, and climate resilience.",
     tags: ["Climate Tech", "IoT", "Renewable Energy", "Youth Empowerment"],
@@ -210,25 +209,22 @@ export const EXPERIENCE: ExperienceEntry[] = [
   {
     org: "GreenShift Climate Innovation",
     role: "Co-Founder & Project Lead",
-    period: "2025 – Present",
-    logo: "/greenshift-logo.png",
+    period: "2023 – Present",
     description:
-      "Co-founded and lead a youth-driven climate innovation initiative focused on renewable energy, e-waste management, and community environmental education across Sierra Leone.",
+      "Leading a climate-tech initiative supported by Sierra Electric Technologies and Freetown City Council, focused on sustainable innovation and youth empowerment across Sierra Leone.",
   },
   {
     org: "Sierra Electric Technologies",
     role: "Administrative Intern",
-    period: "2025 – Present",
-    logo: "/sierra-electric-logo.png",
     description:
-      "Support operations, project documentation, and coordination across engineering and innovation teams at Sierra Leone's electric vehicle and renewable energy technology company.",
+      "Supporting operations, documentation, and technical coordination at Sierra Leone's leading electric vehicle and renewable energy technology company.",
   },
   {
     org: "MOCTI Big 5 AI & Blockchain Hackathon",
     role: "National Finalist",
-    period: "2025",
+    period: "2024",
     description:
-      "Selected as a national finalist for CareerPilot Salone, competing in Sierra Leone's most prestigious technology and innovation hackathon under the Ministry of Communication, Technology and Innovation.",
+      "Selected as a national finalist for CareerPilot Salone, competing in Sierra Leone's most prestigious technology and innovation hackathon.",
   },
 ]
 

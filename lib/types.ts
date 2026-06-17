@@ -29,7 +29,6 @@ export interface Project {
   tone: StatusTone
   badge?: string
   supportedBy?: string
-  logo?: string
   links?: { label: string; href: string }[]
   featured?: boolean
 }
@@ -44,7 +43,6 @@ export interface ExperienceEntry {
   role: string
   period?: string
   description: string
-  logo?: string
 }
 
 export interface Certification {
