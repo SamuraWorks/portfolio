@@ -68,6 +68,9 @@ export function Nav() {
           </a>
           <a
             href="/samuel-samura-cv.pdf"
+            download="Samuel-Samura-CV.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
             className="inline-flex items-center gap-2 rounded-full border border-amber px-4 py-2 text-sm font-medium text-amber transition-colors hover:bg-amber hover:text-primary-foreground"
           >
             <Download className="h-4 w-4" />
@@ -130,6 +133,9 @@ export function Nav() {
             <div className="flex flex-col gap-3 px-5 pt-8">
               <a
                 href="/samuel-samura-cv.pdf"
+                download="Samuel-Samura-CV.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
                 onClick={() => setOpen(false)}
                 className="inline-flex items-center justify-center gap-2 rounded-full bg-amber px-4 py-3 text-sm font-medium text-primary-foreground"
               >
