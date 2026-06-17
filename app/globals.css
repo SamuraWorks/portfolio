@@ -1,0 +1,181 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: var(--font-dm-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-lora), Georgia, 'Times New Roman', serif;
+  --font-display: var(--font-playfair), Georgia, serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  /* Brand tokens */
+  --color-amber: var(--amber);
+  --color-amber-soft: var(--amber-soft);
+  --color-forest: var(--forest);
+  --color-status: var(--status);
+  --color-surface: var(--surface);
+  --color-hairline: var(--hairline);
+
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+}
+
+/* DARK is primary + default */
+:root {
+  color-scheme: dark;
+  --background: #0a0a0b;
+  --foreground: #f0ede8;
+  --card: #141416;
+  --card-foreground: #f0ede8;
+  --popover: #141416;
+  --popover-foreground: #f0ede8;
+  --primary: #f5a623;
+  --primary-foreground: #0a0a0b;
+  --secondary: #1a1a1d;
+  --secondary-foreground: #f0ede8;
+  --muted: #1a1a1d;
+  --muted-foreground: #9b9892;
+  --accent: #2d6a4f;
+  --accent-foreground: #f0ede8;
+  --destructive: #ef4444;
+  --border: #2a2a2d;
+  --input: #2a2a2d;
+  --ring: #f5a623;
+
+  --amber: #f5a623;
+  --amber-soft: rgba(245, 166, 35, 0.12);
+  --forest: #2d6a4f;
+  --status: #00e676;
+  --surface: #141416;
+  --hairline: #2a2a2d;
+
+  --radius: 0.625rem;
+}
+
+.light {
+  color-scheme: light;
+  --background: #fafaf8;
+  --foreground: #1a1a1a;
+  --card: #ffffff;
+  --card-foreground: #1a1a1a;
+  --popover: #ffffff;
+  --popover-foreground: #1a1a1a;
+  --primary: #b87410;
+  --primary-foreground: #ffffff;
+  --secondary: #f0eee9;
+  --secondary-foreground: #1a1a1a;
+  --muted: #f0eee9;
+  --muted-foreground: #6b685f;
+  --accent: #2d6a4f;
+  --accent-foreground: #ffffff;
+  --destructive: #dc2626;
+  --border: #e2dfd8;
+  --input: #e2dfd8;
+  --ring: #b87410;
+
+  --amber: #b87410;
+  --amber-soft: rgba(184, 116, 16, 0.1);
+  --forest: #2d6a4f;
+  --status: #0a9d54;
+  --surface: #ffffff;
+  --hairline: #e2dfd8;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: 'liga' 1, 'calt' 1;
+    -webkit-font-smoothing: antialiased;
+  }
+  html {
+    @apply font-sans;
+    scroll-behavior: smooth;
+  }
+  ::selection {
+    background: var(--amber);
+    color: #0a0a0b;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Utility: thin amber section divider rule */
+.rule-amber {
+  width: 60px;
+  height: 1px;
+  background: var(--amber);
+}
+
+/* Dot-grid pattern (subtle) */
+.dot-grid {
+  background-image: radial-gradient(var(--foreground) 1px, transparent 1px);
+  background-size: 24px 24px;
+  opacity: 0.03;
+}
+
+/* Custom cursor hides default on desktop with fine pointer */
+@media (hover: hover) and (pointer: fine) {
+  .cursor-none-desktop {
+    cursor: none;
+  }
+}
+
+/* Marquee */
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+.animate-marquee {
+  animation: marquee 32s linear infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee {
+    animation: none;
+  }
+}
+
+/* Drop cap */
+.dropcap::first-letter {
+  font-family: var(--font-display);
+  float: left;
+  font-size: 4.5rem;
+  line-height: 3.5rem;
+  padding-right: 0.5rem;
+  padding-top: 0.35rem;
+  color: var(--amber);
+  font-weight: 700;
+}
