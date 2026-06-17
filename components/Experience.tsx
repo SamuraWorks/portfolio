@@ -1,3 +1,4 @@
+import Image from "next/image"
 import { EXPERIENCE } from "@/lib/constants"
 import { SectionHeading } from "./section-heading"
 import { Reveal } from "./reveal"
@@ -35,11 +36,28 @@ export function Experience() {
                         : "md:ml-auto md:pl-12"
                     }`}
                   >
-                    <div className="rounded-2xl border border-hairline bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_12px_40px_-12px_rgba(245,166,35,0.2)]">
-                      <h3 className="font-display text-xl font-bold text-foreground">
-                        {entry.org}
-                      </h3>
-                      <p className="mt-1 font-mono text-sm text-amber">
+                    <div className="rounded-2xl border border-hairline bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_12px_40px_-12px_rgba(34,211,238,0.2)]">
+                      <div
+                        className={`flex items-center gap-3 ${
+                          isLeft ? "md:flex-row-reverse md:text-right" : ""
+                        }`}
+                      >
+                        {entry.logo && (
+                          <span className="grid h-12 w-12 shrink-0 place-items-center overflow-hidden rounded-xl border border-hairline bg-background">
+                            <Image
+                              src={entry.logo || "/placeholder.svg"}
+                              alt={`${entry.org} logo`}
+                              width={48}
+                              height={48}
+                              className="h-full w-full object-contain p-1"
+                            />
+                          </span>
+                        )}
+                        <h3 className="font-display text-xl font-bold text-foreground">
+                          {entry.org}
+                        </h3>
+                      </div>
+                      <p className="mt-2 font-mono text-sm text-amber">
                         {entry.role}
                         {entry.period ? ` · ${entry.period}` : ""}
                       </p>

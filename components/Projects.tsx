@@ -1,3 +1,4 @@
+import Image from "next/image"
 import { ArrowUpRight } from "lucide-react"
 import { PROJECTS } from "@/lib/constants"
 import type { Project } from "@/lib/types"
@@ -71,14 +72,26 @@ function FeaturedCard({ project }: { project: Project }) {
             className="aspect-square rounded-2xl border border-amber/20"
             style={{
               background:
-                "radial-gradient(circle at 30% 30%, rgba(45,106,79,0.35), transparent 60%), radial-gradient(circle at 70% 70%, rgba(245,166,35,0.25), transparent 60%)",
+                "radial-gradient(circle at 30% 30%, rgba(45,212,191,0.25), transparent 60%), radial-gradient(circle at 70% 70%, rgba(34,211,238,0.2), transparent 60%)",
             }}
           >
-            <div className="flex h-full flex-col items-center justify-center gap-3 text-center">
-              <span className="font-display text-6xl text-amber/80">GS</span>
-              <span className="font-mono text-xs uppercase tracking-widest text-foreground/60">
-                Climate Innovation
-              </span>
+            <div className="flex h-full flex-col items-center justify-center gap-4 p-8 text-center">
+              {project.logo ? (
+                <Image
+                  src={project.logo || "/placeholder.svg"}
+                  alt={`${project.name} logo`}
+                  width={220}
+                  height={220}
+                  className="h-auto w-full max-w-[220px] object-contain"
+                />
+              ) : (
+                <>
+                  <span className="font-display text-6xl text-amber/80">GS</span>
+                  <span className="font-mono text-xs uppercase tracking-widest text-foreground/60">
+                    Climate Innovation
+                  </span>
+                </>
+              )}
             </div>
           </div>
         </div>

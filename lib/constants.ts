@@ -120,7 +120,8 @@ export const PROJECTS: Project[] = [
   {
     name: "GreenShift Climate Innovation",
     role: "Co-Founder & Project Lead",
-    supportedBy: "Sierra Electric Technologies · Freetown City Council",
+    supportedBy: "Sierra Electric Technologies",
+    logo: "/greenshift-logo.png",
     description:
       "A climate innovation initiative empowering young people to build solutions in renewable energy, e-waste management, environmental sustainability, and climate resilience.",
     tags: ["Climate Tech", "IoT", "Renewable Energy", "Youth Empowerment"],
@@ -209,22 +210,25 @@ export const EXPERIENCE: ExperienceEntry[] = [
   {
     org: "GreenShift Climate Innovation",
     role: "Co-Founder & Project Lead",
-    period: "2023 – Present",
+    period: "2025 – Present",
+    logo: "/greenshift-logo.png",
     description:
-      "Leading a climate-tech initiative supported by Sierra Electric Technologies and Freetown City Council, focused on sustainable innovation and youth empowerment across Sierra Leone.",
+      "Co-founded and lead a youth-driven climate innovation initiative focused on renewable energy, e-waste management, and community environmental education across Sierra Leone.",
   },
   {
     org: "Sierra Electric Technologies",
     role: "Administrative Intern",
+    period: "2025 – Present",
+    logo: "/sierra-electric-logo.png",
     description:
-      "Supporting operations, documentation, and technical coordination at Sierra Leone's leading electric vehicle and renewable energy technology company.",
+      "Support operations, project documentation, and coordination across engineering and innovation teams at Sierra Leone's electric vehicle and renewable energy technology company.",
   },
   {
     org: "MOCTI Big 5 AI & Blockchain Hackathon",
     role: "National Finalist",
-    period: "2024",
+    period: "2025",
     description:
-      "Selected as a national finalist for CareerPilot Salone, competing in Sierra Leone's most prestigious technology and innovation hackathon.",
+      "Selected as a national finalist for CareerPilot Salone, competing in Sierra Leone's most prestigious technology and innovation hackathon under the Ministry of Communication, Technology and Innovation.",
   },
 ]
 
