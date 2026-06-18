@@ -4,7 +4,6 @@ import { useEffect, useState } from "react"
 import { Download, Menu, X } from "lucide-react"
 import { AnimatePresence, motion } from "framer-motion"
 import { NAV_LINKS, PROFILE } from "@/lib/constants"
-import { ThemeToggle } from "./theme-toggle"
 import { GithubIcon } from "./brand-icons"
 
 export function Nav() {
@@ -56,7 +55,6 @@ export function Nav() {
         </ul>
 
         <div className="hidden items-center gap-3 md:flex">
-          <ThemeToggle />
           <a
             href={PROFILE.github}
             target="_blank"
@@ -76,7 +74,6 @@ export function Nav() {
         </div>
 
         <div className="flex items-center gap-2 md:hidden">
-          <ThemeToggle />
           <button
             type="button"
             onClick={() => setOpen(true)}

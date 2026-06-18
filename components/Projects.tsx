@@ -22,7 +22,7 @@ function Tags({ tags }: { tags: string[] }) {
 
 function FeaturedCard({ project }: { project: Project }) {
   return (
-    <article className="group relative overflow-hidden rounded-3xl border border-hairline border-l-2 border-l-amber bg-card p-7 transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_16px_50px_-16px_rgba(245,166,35,0.3)] sm:p-10">
+    <article className="group relative overflow-hidden rounded-3xl border border-hairline border-l-2 border-l-amber bg-card p-7 transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_16px_50px_-16px_rgba(var(--glow-rgb),0.3)] sm:p-10">
       <div className="pointer-events-none absolute inset-0 dot-grid" />
       <div className="relative grid grid-cols-1 gap-8 lg:grid-cols-[1.4fr_1fr] lg:items-center">
         <div>
@@ -71,7 +71,7 @@ function FeaturedCard({ project }: { project: Project }) {
             className="aspect-square rounded-2xl border border-amber/20"
             style={{
               background:
-                "radial-gradient(circle at 30% 30%, rgba(45,106,79,0.35), transparent 60%), radial-gradient(circle at 70% 70%, rgba(245,166,35,0.25), transparent 60%)",
+                "radial-gradient(circle at 30% 30%, rgba(var(--accent-glow-rgb),0.35), transparent 60%), radial-gradient(circle at 70% 70%, rgba(var(--glow-rgb),0.25), transparent 60%)",
             }}
           >
             <div className="flex h-full flex-col items-center justify-center gap-3 text-center">
@@ -89,7 +89,7 @@ function FeaturedCard({ project }: { project: Project }) {
 
 function ProjectCard({ project }: { project: Project }) {
   return (
-    <article className="group flex h-full flex-col rounded-2xl border border-hairline border-l-2 border-l-amber bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_12px_40px_-12px_rgba(245,166,35,0.25)]">
+    <article className="group flex h-full flex-col rounded-2xl border border-hairline border-l-2 border-l-amber bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_12px_40px_-12px_rgba(var(--glow-rgb),0.25)]">
       <div className="mb-3 flex items-start justify-between gap-3">
         <span className="rounded-full bg-amber-soft px-2.5 py-1 font-mono text-[11px] uppercase tracking-wider text-amber">
           {project.role}

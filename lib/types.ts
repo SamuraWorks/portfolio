@@ -49,3 +49,13 @@ export interface Certification {
   institution: string
   area: string
 }
+
+export interface CertificationGroup {
+  category: string
+  items: {
+    title: string
+    institution: string
+    date: string
+    details: string
+  }[]
+}

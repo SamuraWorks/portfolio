@@ -4,10 +4,10 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
-  --font-sans: var(--font-dm-sans), ui-sans-serif, system-ui, sans-serif;
-  --font-serif: var(--font-lora), Georgia, 'Times New Roman', serif;
-  --font-display: var(--font-playfair), Georgia, serif;
-  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
+  --font-sans: 'DM Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-serif: 'Lora', Georgia, 'Times New Roman', serif;
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
 
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -46,63 +46,39 @@
 /* DARK is primary + default */
 :root {
   color-scheme: dark;
-  --background: #0a0a0b;
-  --foreground: #f0ede8;
-  --card: #141416;
-  --card-foreground: #f0ede8;
-  --popover: #141416;
-  --popover-foreground: #f0ede8;
-  --primary: #f5a623;
-  --primary-foreground: #0a0a0b;
-  --secondary: #1a1a1d;
-  --secondary-foreground: #f0ede8;
-  --muted: #1a1a1d;
-  --muted-foreground: #9b9892;
-  --accent: #2d6a4f;
-  --accent-foreground: #f0ede8;
+  --background: #030712;
+  --foreground: #ffffff;
+  --card: #0f172a;
+  --card-foreground: #ffffff;
+  --popover: #0f172a;
+  --popover-foreground: #ffffff;
+  --primary: #00d2ff;
+  --primary-foreground: #030712;
+  --secondary: #1e293b;
+  --secondary-foreground: #ffffff;
+  --muted: #1e293b;
+  --muted-foreground: #e2e8f0;
+  --accent: #10b981;
+  --accent-foreground: #ffffff;
   --destructive: #ef4444;
-  --border: #2a2a2d;
-  --input: #2a2a2d;
-  --ring: #f5a623;
+  --border: #1f2937;
+  --input: #1f2937;
+  --ring: #00d2ff;
 
-  --amber: #f5a623;
-  --amber-soft: rgba(245, 166, 35, 0.12);
-  --forest: #2d6a4f;
-  --status: #00e676;
-  --surface: #141416;
-  --hairline: #2a2a2d;
+  --amber: #00d2ff;
+  --amber-soft: rgba(0, 210, 255, 0.12);
+  --forest: #10b981;
+  --status: #10b981;
+  --surface: #0f172a;
+  --hairline: #1f2937;
+  
+  --glow-rgb: 0, 210, 255;
+  --accent-glow-rgb: 16, 185, 129;
 
   --radius: 0.625rem;
 }
 
-.light {
-  color-scheme: light;
-  --background: #fafaf8;
-  --foreground: #1a1a1a;
-  --card: #ffffff;
-  --card-foreground: #1a1a1a;
-  --popover: #ffffff;
-  --popover-foreground: #1a1a1a;
-  --primary: #b87410;
-  --primary-foreground: #ffffff;
-  --secondary: #f0eee9;
-  --secondary-foreground: #1a1a1a;
-  --muted: #f0eee9;
-  --muted-foreground: #6b685f;
-  --accent: #2d6a4f;
-  --accent-foreground: #ffffff;
-  --destructive: #dc2626;
-  --border: #e2dfd8;
-  --input: #e2dfd8;
-  --ring: #b87410;
 
-  --amber: #b87410;
-  --amber-soft: rgba(184, 116, 16, 0.1);
-  --forest: #2d6a4f;
-  --status: #0a9d54;
-  --surface: #ffffff;
-  --hairline: #e2dfd8;
-}
 
 @layer base {
   * {
@@ -179,3 +155,35 @@
   color: var(--amber);
   font-weight: 700;
 }
+
+/* Ambient glow animations */
+@keyframes float-glow-1 {
+  0%, 100% {
+    transform: translate(0px, 0px) scale(1);
+  }
+  33% {
+    transform: translate(30px, -50px) scale(1.08);
+  }
+  66% {
+    transform: translate(-20px, 20px) scale(0.95);
+  }
+}
+@keyframes float-glow-2 {
+  0%, 100% {
+    transform: translate(0px, 0px) scale(1);
+  }
+  50% {
+    transform: translate(-40px, 40px) scale(1.1);
+  }
+}
+.animate-float-1 {
+  animation: float-glow-1 25s ease-in-out infinite alternate;
+}
+.animate-float-2 {
+  animation: float-glow-2 30s ease-in-out infinite alternate;
+}
+
+.ambient-glow {
+  will-change: transform;
+}
+

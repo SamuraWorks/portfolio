@@ -28,10 +28,10 @@ export function Hero() {
             transition={{ duration: 0.5 }}
             className="mb-6 inline-flex items-center gap-2 rounded-full border border-hairline bg-card/50 px-4 py-1.5 font-mono text-xs text-muted-foreground"
           >
-            <span className="h-2 w-2 rounded-full bg-[#00e676]" />
+            <span className="h-2 w-2 rounded-full bg-status" />
             Freetown, Sierra Leone · Open to Opportunities
           </motion.p>
-
+          
           <h1 className="font-display text-4xl font-bold leading-[1.05] text-balance text-white sm:text-5xl lg:text-6xl xl:text-7xl">
             {words.map((word, i) => (
               <motion.span
@@ -114,12 +114,12 @@ export function Hero() {
           <div className="relative">
             <div
               className="absolute -inset-3 rounded-[2rem] opacity-50 blur-2xl"
-              style={{ background: "radial-gradient(circle, rgba(245,166,35,0.4), transparent 70%)" }}
+              style={{ background: "radial-gradient(circle, rgba(var(--glow-rgb),0.4), transparent 70%)" }}
               aria-hidden="true"
             />
             <div className="relative overflow-hidden rounded-[1.75rem] ring-2 ring-amber/70">
               <Image
-                src="/samuel-samura.png"
+                src="/samuel-samura.jpg"
                 alt="Portrait of Samuel Samura, engineer and climate-tech innovator"
                 width={520}
                 height={640}

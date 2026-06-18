@@ -35,7 +35,7 @@ export function Experience() {
                         : "md:ml-auto md:pl-12"
                     }`}
                   >
-                    <div className="rounded-2xl border border-hairline bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_12px_40px_-12px_rgba(245,166,35,0.2)]">
+                    <div className="rounded-2xl border border-hairline bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_12px_40px_-12px_rgba(var(--glow-rgb),0.2)]">
                       <h3 className="font-display text-xl font-bold text-foreground">
                         {entry.org}
                       </h3>

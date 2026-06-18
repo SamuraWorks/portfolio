@@ -1,10 +1,10 @@
 import type { StatusTone } from "@/lib/types"
 
 const TONE: Record<StatusTone, { dot: string; text: string; ring: string }> = {
-  active: { dot: "bg-[#00e676]", text: "text-[#00e676]", ring: "ring-[#00e676]/30" },
-  development: { dot: "bg-[#f5a623]", text: "text-amber", ring: "ring-amber/30" },
-  finalist: { dot: "bg-[#f5a623]", text: "text-amber", ring: "ring-amber/30" },
-  prototype: { dot: "bg-[#3b82f6]", text: "text-[#3b82f6]", ring: "ring-[#3b82f6]/30" },
+  active: { dot: "bg-status", text: "text-status", ring: "ring-status/30" },
+  development: { dot: "bg-amber", text: "text-amber", ring: "ring-amber/30" },
+  finalist: { dot: "bg-amber", text: "text-amber", ring: "ring-amber/30" },
+  prototype: { dot: "bg-blue-500", text: "text-blue-500", ring: "ring-blue-500/30" },
 }
 
 export function StatusBadge({

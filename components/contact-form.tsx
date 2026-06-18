@@ -46,6 +46,8 @@ export function ContactForm() {
 
   const selectedSubject = watch("subject")
   const currentMessage = watch("message")
+  const currentName = watch("name")
+  const currentEmail = watch("email")
   const prevSubjectRef = useRef("")
 
   useEffect(() => {
@@ -64,13 +66,34 @@ export function ContactForm() {
     }
   }, [selectedSubject, currentMessage, setValue])
 
+  const cleanPhone = PROFILE.phone.replace(/[^0-9]/g, "")
+  const emailAddress = PROFILE.email
+
+  const handleQuickWhatsApp = () => {
+    if (!selectedSubject) return
+    const messageToSend = currentMessage || TEMPLATES[selectedSubject] || ""
+    const namePart = currentName ? `*Name:* ${currentName}\n` : ""
+    const emailPart = currentEmail ? `*Email:* ${currentEmail}\n` : ""
+    const textPayload = `*Portfolio Contact Request*\n\n${namePart}${emailPart}*Subject:* ${selectedSubject}\n\n*Message:*\n${messageToSend}`
+    window.open(`https://wa.me/${cleanPhone}?text=${encodeURIComponent(textPayload)}`, "_blank")
+    finalizeSubmission()
+  }
+
+  const handleQuickEmail = () => {
+    if (!selectedSubject) return
+    const messageToSend = currentMessage || TEMPLATES[selectedSubject] || ""
+    const subjectLine = `[Portfolio Contact] ${selectedSubject}${currentName ? ` from ${currentName}` : ""}`
+    const namePart = currentName ? `Name: ${currentName}\n` : ""
+    const emailPart = currentEmail ? `Email: ${currentEmail}\n` : ""
+    const bodyText = `${namePart}${emailPart}Subject: ${selectedSubject}\n\nMessage:\n${messageToSend}`
+    window.open(`mailto:${emailAddress}?subject=${encodeURIComponent(subjectLine)}&body=${encodeURIComponent(bodyText)}`, "_blank")
+    finalizeSubmission()
+  }
+
   async function onSubmit(values: FormValues) {
     setPendingValues(values)
     setShowChannelSelect(true)
   }
-
-  const cleanPhone = PROFILE.phone.replace(/[^0-9]/g, "")
-  const emailAddress = PROFILE.email
 
   const handleSendEmail = () => {
     if (!pendingValues) return
@@ -194,6 +217,43 @@ export function ContactForm() {
           />
           {errors.message && <p className="mt-1.5 text-xs text-destructive">{errors.message.message}</p>}
         </div>
+
+        {selectedSubject && (
+          <div className="rounded-xl border border-hairline bg-card/60 p-4 space-y-3 animate-in fade-in slide-in-from-bottom-2 duration-300">
+            <div className="flex items-center justify-between">
+              <span className="text-xs font-mono text-amber font-semibold tracking-wider uppercase flex items-center gap-1.5">
+                <span className="h-1.5 w-1.5 rounded-full bg-amber animate-pulse" />
+                Ready Message Draft
+              </span>
+              <span className="text-[10px] text-muted-foreground font-mono">
+                Skip form validation
+              </span>
+            </div>
+            
+            <div className="rounded-lg bg-background/80 border border-hairline p-2.5 text-xs text-muted-foreground max-h-24 overflow-y-auto font-mono whitespace-pre-wrap select-all">
+              {`Subject: [Portfolio Contact] ${selectedSubject}${currentName ? ` from ${currentName}` : ""}\n\n${currentMessage || TEMPLATES[selectedSubject] || ""}`}
+            </div>
+
+            <div className="grid grid-cols-2 gap-3">
+              <button
+                type="button"
+                onClick={handleQuickWhatsApp}
+                className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#25D366]/10 hover:bg-[#25D366]/20 text-[#25D366] border border-[#25D366]/30 px-3 py-2.5 text-xs font-semibold transition-all hover:-translate-y-0.5 active:translate-y-0"
+              >
+                <MessageSquare className="h-3.5 w-3.5" />
+                WhatsApp Draft
+              </button>
+              <button
+                type="button"
+                onClick={handleQuickEmail}
+                className="inline-flex items-center justify-center gap-2 rounded-lg bg-amber/10 hover:bg-amber/20 text-amber border border-amber/30 px-3 py-2.5 text-xs font-semibold transition-all hover:-translate-y-0.5 active:translate-y-0"
+              >
+                <Mail className="h-3.5 w-3.5" />
+                Email Draft
+              </button>
+            </div>
+          </div>
+        )}
 
         <button
           type="submit"

@@ -16,7 +16,7 @@ export function CurrentlyBuilding() {
         <RevealGroup className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2">
           {BUILDING_CARDS.map((card) => (
             <RevealChild key={card.title}>
-              <article className="group h-full rounded-2xl border border-hairline border-l-2 border-l-amber bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_12px_40px_-12px_rgba(245,166,35,0.25)] sm:p-7">
+              <article className="group h-full rounded-2xl border border-hairline border-l-2 border-l-amber bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_12px_40px_-12px_rgba(var(--glow-rgb),0.25)] sm:p-7">
                 <div className="mb-4 flex items-start justify-between gap-4">
                   <h3 className="flex items-center gap-2.5 font-display text-xl font-bold text-foreground">
                     <span aria-hidden="true" className="text-2xl">
