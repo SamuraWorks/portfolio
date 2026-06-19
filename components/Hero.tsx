@@ -1,6 +1,7 @@
 "use client"
 
 import Image from "next/image"
+import Link from "next/link"
 import { ArrowRight, BookOpen } from "lucide-react"
 import { motion, useReducedMotion } from "framer-motion"
 import { HERO, MARQUEE_ITEMS } from "@/lib/constants"
@@ -87,20 +88,20 @@ export function Hero() {
             transition={{ delay: 1, duration: 0.5 }}
             className="mt-9 flex flex-wrap items-center gap-4"
           >
-            <a
-              href="#projects"
+            <Link
+              href="/projects"
               className="inline-flex items-center gap-2 rounded-full bg-amber px-6 py-3 text-sm font-semibold text-primary-foreground transition-transform hover:-translate-y-0.5"
             >
               View My Work
               <ArrowRight className="h-4 w-4" />
-            </a>
-            <a
-              href="#story"
+            </Link>
+            <Link
+              href="/about"
               className="inline-flex items-center gap-2 rounded-full border border-amber px-6 py-3 text-sm font-semibold text-amber transition-colors hover:bg-amber hover:text-primary-foreground"
             >
               <BookOpen className="h-4 w-4" />
               Read My Story
-            </a>
+            </Link>
           </motion.div>
         </div>
 

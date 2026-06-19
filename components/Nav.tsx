@@ -3,12 +3,15 @@
 import { useEffect, useState } from "react"
 import { Download, Menu, X } from "lucide-react"
 import { AnimatePresence, motion } from "framer-motion"
+import Link from "next/link"
+import { usePathname } from "next/navigation"
 import { NAV_LINKS, PROFILE } from "@/lib/constants"
 import { GithubIcon } from "./brand-icons"
 
 export function Nav() {
   const [scrolled, setScrolled] = useState(false)
   const [open, setOpen] = useState(false)
+  const pathname = usePathname()
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 24)
@@ -33,25 +36,37 @@ export function Nav() {
       }`}
     >
       <nav className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5 lg:px-8">
-        <a
-          href="#top"
+        <Link
+          href="/"
           className="font-display text-2xl font-bold tracking-tight text-amber"
           aria-label="Samuel Samura — home"
         >
           {PROFILE.monogram}
-        </a>
+        </Link>
 
         <ul className="hidden items-center gap-8 md:flex">
-          {NAV_LINKS.map((link) => (
-            <li key={link.href}>
-              <a
-                href={link.href}
-                className="relative text-sm text-foreground/75 transition-colors hover:text-amber"
-              >
-                {link.label}
-              </a>
-            </li>
-          ))}
+          {NAV_LINKS.map((link) => {
+            const isActive = pathname === link.href
+            return (
+              <li key={link.href}>
+                <Link
+                  href={link.href}
+                  className={`relative pb-1 text-sm transition-colors ${
+                    isActive ? "text-amber font-medium" : "text-foreground/75 hover:text-amber"
+                  }`}
+                >
+                  {link.label}
+                  {isActive && (
+                    <motion.span
+                      layoutId="activeNav"
+                      className="absolute inset-x-0 -bottom-1 h-0.5 bg-amber"
+                      transition={{ type: "spring", stiffness: 380, damping: 30 }}
+                    />
+                  )}
+                </Link>
+              </li>
+            )
+          })}
         </ul>
 
         <div className="hidden items-center gap-3 md:flex">
@@ -107,22 +122,27 @@ export function Nav() {
               </button>
             </div>
             <ul className="flex flex-col gap-2 px-5 pt-8">
-              {NAV_LINKS.map((link, i) => (
-                <motion.li
-                  key={link.href}
-                  initial={{ opacity: 0, x: -20 }}
-                  animate={{ opacity: 1, x: 0 }}
-                  transition={{ delay: 0.05 * i }}
-                >
-                  <a
-                    href={link.href}
-                    onClick={() => setOpen(false)}
-                    className="block border-b border-hairline py-4 font-display text-2xl text-foreground transition-colors hover:text-amber"
+              {NAV_LINKS.map((link, i) => {
+                const isActive = pathname === link.href
+                return (
+                  <motion.li
+                    key={link.href}
+                    initial={{ opacity: 0, x: -20 }}
+                    animate={{ opacity: 1, x: 0 }}
+                    transition={{ delay: 0.05 * i }}
                   >
-                    {link.label}
-                  </a>
-                </motion.li>
-              ))}
+                    <Link
+                      href={link.href}
+                      onClick={() => setOpen(false)}
+                      className={`block border-b border-hairline py-4 font-display text-2xl transition-colors ${
+                        isActive ? "text-amber font-bold" : "text-foreground hover:text-amber"
+                      }`}
+                    >
+                      {link.label}
+                    </Link>
+                  </motion.li>
+                )
+              })}
             </ul>
             <div className="flex flex-col gap-3 px-5 pt-8">
               <a

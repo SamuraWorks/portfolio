@@ -3,6 +3,9 @@ import type { Metadata, Viewport } from "next"
 import "./globals.css"
 import { PROFILE } from "@/lib/constants"
 import { BackgroundGlows } from "@/components/background-glows"
+import { Nav } from "@/components/Nav"
+import { Footer } from "@/components/Footer"
+import { CustomCursor } from "@/components/custom-cursor"
 
 const SITE_URL = "https://samuelsamura.com"
 
@@ -109,7 +112,10 @@ export default function RootLayout({
       </head>
       <body className="font-sans antialiased relative min-h-screen">
         <BackgroundGlows />
-        {children}
+        <CustomCursor />
+        <Nav />
+        <main>{children}</main>
+        <Footer />
         {process.env.NODE_ENV === "production" && <Analytics />}
       </body>
     </html>
