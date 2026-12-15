@@ -4,7 +4,7 @@ import { Experience } from "@/components/Experience"
 
 export const metadata: Metadata = {
   title: "About Samuel Samura — Engineer & Climate-Tech Innovator",
-  description: "Learn more about Samuel Samura's background, education at Fourah Bay College, and work experience.",
+  description: "Learn about Samuel Samura's engineering journey, Sierra Electric Technologies internship, and leadership with Syscend and Compassion in Action.",
 }
 
 export default function AboutPage() {

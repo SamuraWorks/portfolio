@@ -1,6 +1,20 @@
 import { z } from "zod"
 import { defineCollection, defineConfig, fields } from "v0-cms/config"
 
+const experience = z.object({
+  title: z.string().min(1),
+  status: z.enum(["draft", "published"]).default("published"),
+  role: z.string().min(1),
+  order: z.number().default(0),
+  period: z.string().optional(),
+  description: fields.textarea(),
+  gallery: z.array(z.object({
+    src: z.string().url(),
+    alt: z.string().min(1),
+    caption: z.string().min(1),
+  })).default([]),
+})
+
 const credential = z.object({
   title: z.string().min(1),
   issuer: z.string().min(1),
@@ -37,6 +51,12 @@ const credential = z.object({
 export default defineConfig({
   assetsDir: "public/certificates/previews",
   collections: {
+    experiences: defineCollection({
+      label: "Experience",
+      body: false,
+      titleField: "title",
+      schema: experience,
+    }),
     certificates: defineCollection({
       label: "Certificates",
       body: false,
