@@ -12,6 +12,7 @@ credentials:
     credential: Certified Practice Venture
     duration: 18 hours
     focus: Venture Idea Development
+    details: Completed an 18-hour entrepreneurship bootcamp focused on shaping a venture idea into a practical, certified practice venture.
     originalPdf: /certificates/wadhwani-foundation-gold-certificate.pdf
     featured: true
   - title: Fortinet Certified Fundamentals in Cybersecurity
@@ -113,21 +114,25 @@ credentials:
     issuer: Baobab
     category: Other
     completedAt: 'Date not specified'
+    details: Certificate for completing Baobab programme PS521.
     originalPdf: /certificates/baobab-ps521.pdf
   - title: Baobab PS510 Certificate
     issuer: Baobab
     category: Other
     completedAt: 'Date not specified'
+    details: Certificate for completing Baobab programme PS510.
     originalPdf: /certificates/baobab-ps510.pdf
   - title: Baobab TL301 Certificate
     issuer: Baobab
     category: Other
     completedAt: 'Date not specified'
+    details: Certificate for completing Baobab programme TL301.
     originalPdf: /certificates/baobab-tl301.pdf
   - title: Course Completion Certificate
     issuer: Issuer not specified in the provided document name
     category: Other
     completedAt: 'Date not specified'
+    details: General course-completion record; course title and issuing organization are not identified in the supplied file name.
     originalPdf: /certificates/course-completion.pdf
   - title: Three Days Worship Conference
     issuer: VOW Worship Ministry (Makeni, Sierra Leone)
