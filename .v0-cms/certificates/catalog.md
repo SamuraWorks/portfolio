@@ -12,6 +12,7 @@ credentials:
     credential: Certified Practice Venture
     duration: 18 hours
     focus: Venture Idea Development
+    originalPdf: /certificates/wadhwani-foundation-gold-certificate.pdf
     featured: true
   - title: Fortinet Certified Fundamentals in Cybersecurity
     issuer: Fortinet Training Institute
@@ -27,7 +28,7 @@ credentials:
     issuer: The Open University (FutureLearn)
     category: Cybersecurity
     completedAt: 'Oct 19, 2025'
-    details: 'Accredited by IISP & NCSC. Duration: 8 weeks. Completed with a 99% overall score.'
+    details: 'Accredited by IISP and NCSC. Eight-week course completed with a 99% overall score.'
   - title: Networking Basics
     issuer: Cisco Networking Academy
     category: Networking & IT
@@ -101,11 +102,33 @@ credentials:
     category: Climate & Sustainability
     completedAt: 'Sep 2025'
     details: Covers recycling, reuse, and sustainable waste management.
+    originalPdf: /certificates/how-to-prevent-e-waste.pdf
   - title: Energy Saving at Sea
     issuer: International Maritime Organization (IMO) / GreenVoyage2050
     category: Climate & Sustainability
     completedAt: 'Sep 2025'
     details: Focus on maritime energy efficiency and sustainability.
+    originalPdf: /certificates/energy-saving-at-sea.pdf
+  - title: Baobab PS521 Certificate
+    issuer: Baobab
+    category: Other
+    completedAt: 'Date not specified'
+    originalPdf: /certificates/baobab-ps521.pdf
+  - title: Baobab PS510 Certificate
+    issuer: Baobab
+    category: Other
+    completedAt: 'Date not specified'
+    originalPdf: /certificates/baobab-ps510.pdf
+  - title: Baobab TL301 Certificate
+    issuer: Baobab
+    category: Other
+    completedAt: 'Date not specified'
+    originalPdf: /certificates/baobab-tl301.pdf
+  - title: Course Completion Certificate
+    issuer: Issuer not specified in the provided document name
+    category: Other
+    completedAt: 'Date not specified'
+    originalPdf: /certificates/course-completion.pdf
   - title: Three Days Worship Conference
     issuer: VOW Worship Ministry (Makeni, Sierra Leone)
     category: Other

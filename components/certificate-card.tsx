@@ -63,6 +63,13 @@ export function CertificateCard({ certificate }: { certificate: Certificate }) {
               Enlarge preview
             </span>
           </a>
+        ) : certificate.originalPdf ? (
+          <iframe
+            src={`${certificate.originalPdf}#toolbar=0&navpanes=0`}
+            title={`Certificate preview: ${certificate.title}, issued by ${certificate.issuer}`}
+            className="h-full w-full border-0 bg-background"
+            loading={certificate.featured ? "eager" : "lazy"}
+          />
         ) : (
           <div className="flex flex-col items-center gap-3 px-6 text-center">
             <div className="flex size-12 items-center justify-center rounded-full border border-amber/25 bg-amber-soft text-amber">

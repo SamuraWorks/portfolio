@@ -72,7 +72,7 @@ export default function RootLayout({
     url: SITE_URL,
     email: `mailto:${PROFILE.email}`,
     telephone: PROFILE.phone,
-    image: `${SITE_URL}/samuel-samura.png`,
+    image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG_20260703_042354_068-9sFysqASKcfHiZOtL0fmZOAVdCc30C.jpg",
     sameAs: [PROFILE.github, PROFILE.linkedin],
     address: {
       "@type": "PostalAddress",

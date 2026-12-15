@@ -120,7 +120,7 @@ export function Hero() {
             />
             <div className="relative overflow-hidden rounded-[1.75rem] ring-2 ring-amber/70">
               <Image
-                src="/samuel-samura.jpg"
+                src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG_20260703_042354_068-9sFysqASKcfHiZOtL0fmZOAVdCc30C.jpg"
                 alt="Portrait of Samuel Samura, engineer and climate-tech innovator"
                 width={520}
                 height={640}
