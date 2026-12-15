@@ -45,6 +45,10 @@ const credential = z.object({
     title: "Original PDF path",
     description: "Public URL path for this certificate's matching original, e.g. /certificates/originals/descriptive-name.pdf.",
   }),
+  fileStatus: z.enum(["needs-reupload"]).optional().meta({
+    title: "File status",
+    description: "Set when the attached PDF is damaged and must be replaced with a fresh original.",
+  }),
   featured: z.boolean().default(false),
 })
 

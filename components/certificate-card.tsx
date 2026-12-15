@@ -14,6 +14,7 @@ type Certificate = {
   details?: string
   previewImage?: string
   originalPdf?: string
+  fileStatus?: "needs-reupload"
   featured: boolean
 }
 
@@ -29,8 +30,9 @@ function formatCompletionDate(value: string) {
 }
 
 export function CertificateCard({ certificate }: { certificate: Certificate }) {
-  const previewHref = certificate.previewImage || certificate.originalPdf
-  const viewHref = certificate.originalPdf || certificate.previewImage
+  const viewHref =
+    certificate.previewImage ||
+    (certificate.fileStatus === "needs-reupload" ? undefined : certificate.originalPdf)
 
   return (
     <article
@@ -73,9 +75,11 @@ export function CertificateCard({ certificate }: { certificate: Certificate }) {
                 Certificate image preview unavailable
               </p>
               <p className="mt-1 font-sans text-sm leading-relaxed text-muted-foreground">
-                {certificate.originalPdf
-                  ? "The supplied PDF is available to open or download below, but it does not render a certificate image here."
-                  : "An original certificate file has not been supplied yet."}
+                {certificate.fileStatus === "needs-reupload"
+                  ? "The attached PDF is damaged and has been disabled. Upload a fresh original file to restore viewing and download links."
+                  : certificate.originalPdf
+                    ? "The supplied PDF is linked below; add a preview image to show it in the gallery."
+                    : "An original certificate file has not been supplied yet."}
               </p>
             </div>
           </div>
@@ -164,10 +168,10 @@ export function CertificateCard({ certificate }: { certificate: Certificate }) {
             </a>
           ) : (
             <span className="inline-flex min-h-11 items-center rounded-full border border-hairline px-4 py-2 font-sans text-sm text-muted-foreground">
-              Certificate file pending
+              {certificate.fileStatus === "needs-reupload" ? "Original PDF needs re-upload" : "Certificate file pending"}
             </span>
           )}
-          {certificate.originalPdf && (
+          {certificate.originalPdf && certificate.fileStatus !== "needs-reupload" && (
             <a
               href={certificate.originalPdf}
               download
@@ -177,7 +181,7 @@ export function CertificateCard({ certificate }: { certificate: Certificate }) {
               Download PDF
             </a>
           )}
-          {previewHref && !certificate.originalPdf && (
+          {certificate.previewImage && !certificate.originalPdf && (
             <span className="self-center font-sans text-xs text-muted-foreground">
               PDF download unavailable
             </span>

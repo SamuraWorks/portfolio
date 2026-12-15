@@ -62,7 +62,7 @@ export const MARQUEE_ITEMS = [
 ]
 
 export const STATS: Stat[] = [
-  { value: 20, suffix: "", label: "Professional Certifications" },
+  { value: 24, suffix: "", label: "Professional Certifications" },
   { value: 8, suffix: "", label: "Major Innovation Projects" },
   { value: 1, suffix: "", label: "National Hackathon Finalist" },
   { value: 100, suffix: "+", label: "Young People Impacted" },
@@ -428,7 +428,7 @@ export const CERTIFICATION_GROUPS: CertificationGroup[] = [
 ]
 
 export const CERT_FOOTNOTE =
-  "20 professional credentials across cybersecurity, networking, software programming, data analysis, project management, climate resilience, entrepreneurship, and sustainability."
+  "24 professional credentials across cybersecurity, networking, software programming, data analysis, project management, climate resilience, entrepreneurship, and sustainability."
 
 export const VISION = {
   title: "Building Technology That Solves Real Problems",

@@ -14,6 +14,7 @@ credentials:
     focus: Venture Idea Development
     details: Completed an 18-hour entrepreneurship bootcamp focused on shaping a venture idea into a practical, certified practice venture.
     originalPdf: /certificates/wadhwani-foundation-gold-certificate.pdf
+    fileStatus: needs-reupload
     featured: true
   - title: Fortinet Certified Fundamentals in Cybersecurity
     issuer: Fortinet Training Institute
@@ -104,36 +105,42 @@ credentials:
     completedAt: 'Sep 2025'
     details: Covers recycling, reuse, and sustainable waste management.
     originalPdf: /certificates/how-to-prevent-e-waste.pdf
+    fileStatus: needs-reupload
   - title: Energy Saving at Sea
     issuer: International Maritime Organization (IMO) / GreenVoyage2050
     category: Climate & Sustainability
     completedAt: 'Sep 2025'
     details: Focus on maritime energy efficiency and sustainability.
     originalPdf: /certificates/energy-saving-at-sea.pdf
+    fileStatus: needs-reupload
   - title: Baobab PS521 Certificate
     issuer: Baobab
     category: Other
     completedAt: 'Date not specified'
     details: Certificate for completing Baobab programme PS521.
     originalPdf: /certificates/baobab-ps521.pdf
+    fileStatus: needs-reupload
   - title: Baobab PS510 Certificate
     issuer: Baobab
     category: Other
     completedAt: 'Date not specified'
     details: Certificate for completing Baobab programme PS510.
     originalPdf: /certificates/baobab-ps510.pdf
+    fileStatus: needs-reupload
   - title: Baobab TL301 Certificate
     issuer: Baobab
     category: Other
     completedAt: 'Date not specified'
     details: Certificate for completing Baobab programme TL301.
     originalPdf: /certificates/baobab-tl301.pdf
+    fileStatus: needs-reupload
   - title: Course Completion Certificate
     issuer: Issuer not specified in the provided document name
     category: Other
     completedAt: 'Date not specified'
     details: General course-completion record; course title and issuing organization are not identified in the supplied file name.
     originalPdf: /certificates/course-completion.pdf
+    fileStatus: needs-reupload
   - title: Three Days Worship Conference
     issuer: VOW Worship Ministry (Makeni, Sierra Leone)
     category: Other
