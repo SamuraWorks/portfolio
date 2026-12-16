@@ -29,13 +29,14 @@ export const NAV_LINKS = [
   { label: "About", href: "/about" },
   { label: "Projects", href: "/projects" },
   { label: "Skills", href: "/skills" },
+  { label: "Certificates", href: "/certifications" },
   { label: "Contact", href: "/contact" },
 ]
 
 export const HERO = {
   headline: "Engineering Technology for Africa's Future",
   roles: [
-    "Electrical & Electronics Engineer",
+    "Electrical & Electronics Engineering Student",
     "Climate Innovator",
     "Embedded Systems Builder",
     "AI & IoT Developer",
@@ -61,7 +62,7 @@ export const MARQUEE_ITEMS = [
 ]
 
 export const STATS: Stat[] = [
-  { value: 19, suffix: "", label: "Professional Certifications" },
+  { value: 24, suffix: "", label: "Professional Certifications" },
   { value: 8, suffix: "", label: "Major Innovation Projects" },
   { value: 1, suffix: "", label: "National Hackathon Finalist" },
   { value: 100, suffix: "+", label: "Young People Impacted" },
@@ -72,7 +73,7 @@ export const STORY_TITLE = "From Ganya Village to Building Tech for Africa"
 export const STORY_PARAGRAPHS = [
   "My name is Samuel Samura — an Electrical and Electronics Engineering student, technology enthusiast, and innovation-driven problem solver from Sierra Leone.",
   "I was born in Ganya Village, Falaba District, Northern Sierra Leone, and raised in Kabala, Koinadugu District. Growing up in communities where access to technology and modern infrastructure was limited, I developed a deep curiosity about how things work and how innovation can solve real-world problems.",
-  "My educational journey began at Nazareth House Apostolate Primary School in Kabala, where I built a strong foundation in learning and discipline. I later attended Kabala Secondary School before proceeding to Kabala Christian Secondary School in 2018 to pursue my secondary education in the science stream. During these years, my fascination with mathematics, physics, electricity, and technology grew — inspiring my ambition to become an engineer.",
+  "My educational journey began at Nazareth House Apostolate Primary School in Kabala, where I built a strong foundation in learning and discipline. After primary school, I attended Kabala Secondary School for junior secondary education, then continued to Kabala Christian Secondary School for senior secondary school in the science stream. During these years, my fascination with mathematics, physics, electricity, and technology grew — inspiring my ambition to study engineering.",
   "Today, I am a fourth-year Electrical and Electronics Engineering student at Fourah Bay College, University of Sierra Leone, specializing in Computer and Communication Engineering. My studies have expanded my interests into software engineering, artificial intelligence, embedded systems, communication technologies, renewable energy, and innovation-driven development.",
   "What started as curiosity across two Northern Sierra Leone communities — Ganya Village in Falaba District and Kabala in Koinadugu District — has grown into a mission to use technology, engineering, and innovation to create practical solutions that improve lives across Sierra Leone and Africa.",
 ]
@@ -84,8 +85,8 @@ export const TIMELINE_STOPS: TimelineStop[] = [
   { title: "Born in Ganya Village, Falaba District", detail: "Northern Sierra Leone" },
   { title: "Raised in Kabala, Koinadugu District" },
   { title: "Nazareth House Apostolate Primary School", detail: "Completed: 2014" },
-  { title: "Kabala Secondary School", detail: "Completed: 2018" },
-  { title: "Kabala Christian Secondary School", detail: "Science Stream, Completed: 2021" },
+  { title: "Kabala Secondary School", detail: "Junior Secondary School, Completed: 2018" },
+  { title: "Kabala Christian Secondary School", detail: "Senior Secondary School · Science Stream, Completed: 2021" },
   {
     title: "Fourah Bay College, University of Sierra Leone",
     detail: "BSc in Electrical & Electronics Engineering — Computer & Communication Engineering Option (Expected 2027)",
@@ -427,7 +428,7 @@ export const CERTIFICATION_GROUPS: CertificationGroup[] = [
 ]
 
 export const CERT_FOOTNOTE =
-  "19 professional certifications across cybersecurity, networking, software programming, data analysis, project management, climate resilience, and sustainability."
+  "24 professional credentials across cybersecurity, networking, software programming, data analysis, project management, climate resilience, entrepreneurship, and sustainability."
 
 export const VISION = {
   title: "Building Technology That Solves Real Problems",

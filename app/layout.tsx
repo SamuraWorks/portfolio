@@ -11,19 +11,19 @@ const SITE_URL = "https://samuelsamura.com"
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "Samuel Samura — Engineer, Software Developer & Climate-Tech Innovator",
+  title: "Samuel Samura — Engineering Student, Software Developer & Climate-Tech Innovator",
   description:
-    "Samuel Samura is an Electrical & Electronics Engineering student, software engineer, and climate-tech innovator from Sierra Leone. Co-Founder of GreenShift Climate Innovation and MOCTI Hackathon National Finalist.",
+    "Samuel Samura is an Electrical & Electronics Engineering student, software developer, and climate-tech innovator from Sierra Leone. Co-Founder of GreenShift Climate Innovation and MOCTI Hackathon National Finalist.",
   generator: "v0.app",
   applicationName: "Samuel Samura Portfolio",
   authors: [{ name: "Samuel Samura" }],
   keywords: [
     "Samuel Samura",
-    "Sierra Leone engineer",
+    "Sierra Leone engineering student",
     "climate tech Africa",
     "GreenShift Climate Innovation",
     "Fourah Bay College",
-    "software engineer",
+    "software developer",
     "AI",
     "embedded systems",
     "MOCTI Hackathon",
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     url: SITE_URL,
     title: "Samuel Samura — Engineering Technology for Africa's Future",
     description:
-      "Founder, engineer, and climate-tech innovator from Sierra Leone building intelligent software and climate solutions with measurable impact.",
+      "Engineering student, software developer, and climate-tech innovator from Sierra Leone building intelligent software and climate solutions with measurable impact.",
     siteName: "Samuel Samura",
     images: [
       {
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Samuel Samura — Engineering Technology for Africa's Future",
     description:
-      "Founder, engineer, and climate-tech innovator from Sierra Leone building intelligent software and climate solutions.",
+      "Engineering student, software developer, and climate-tech innovator from Sierra Leone building intelligent software and climate solutions.",
     images: ["/og-image.png"],
   },
 }
@@ -68,11 +68,11 @@ export default function RootLayout({
     "@context": "https://schema.org",
     "@type": "Person",
     name: PROFILE.name,
-    jobTitle: "Electrical & Electronics Engineering Student, Software Engineer, Climate-Tech Innovator",
+    jobTitle: "Electrical & Electronics Engineering Student, Software Developer, Climate-Tech Innovator",
     url: SITE_URL,
     email: `mailto:${PROFILE.email}`,
     telephone: PROFILE.phone,
-    image: `${SITE_URL}/samuel-samura.png`,
+    image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG_20260703_042354_068-9sFysqASKcfHiZOtL0fmZOAVdCc30C.jpg",
     sameAs: [PROFILE.github, PROFILE.linkedin],
     address: {
       "@type": "PostalAddress",
